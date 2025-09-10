@@ -21,6 +21,57 @@ export const knowledgeCards: KnowledgeCard[] = [
     id: '1',
     title: 'Understanding Anxiety',
     content: 'Anxiety is a normal response to stress, but when it becomes overwhelming, it can impact daily life. Learn coping strategies and when to seek help.',
+    fullContent: `# Understanding Anxiety
+
+Anxiety is a natural human emotion that everyone experiences from time to time. It's our body's way of responding to stress and potential threats. However, when anxiety becomes persistent, excessive, or interferes with daily activities, it may be a sign of an anxiety disorder.
+
+## What is Anxiety?
+
+Anxiety is characterized by feelings of worry, fear, or unease about future events or situations. While it's normal to feel anxious before a big exam, job interview, or important presentation, some people experience anxiety in situations that don't warrant such a response.
+
+## Common Symptoms
+
+**Physical symptoms:**
+- Rapid heartbeat
+- Sweating
+- Trembling or shaking
+- Shortness of breath
+- Muscle tension
+- Fatigue
+
+**Emotional symptoms:**
+- Persistent worry
+- Feeling overwhelmed
+- Irritability
+- Restlessness
+- Difficulty concentrating
+
+## Coping Strategies
+
+### 1. Deep Breathing Exercises
+Practice the 4-7-8 technique: breathe in for 4 counts, hold for 7, exhale for 8.
+
+### 2. Progressive Muscle Relaxation
+Systematically tense and relax different muscle groups in your body.
+
+### 3. Mindfulness and Meditation
+Focus on the present moment without judgment.
+
+### 4. Regular Exercise
+Physical activity can significantly reduce anxiety symptoms.
+
+### 5. Healthy Sleep Habits
+Aim for 7-9 hours of quality sleep each night.
+
+## When to Seek Professional Help
+
+Consider reaching out to a mental health professional if:
+- Anxiety interferes with daily activities
+- You avoid situations due to anxiety
+- You experience panic attacks
+- You have thoughts of self-harm
+
+Remember, seeking help is a sign of strength, not weakness. With proper support and treatment, anxiety can be effectively managed.`,
     language: 'en',
     category: 'Mental Health',
     tags: ['anxiety', 'coping', 'mental health']
@@ -29,6 +80,50 @@ export const knowledgeCards: KnowledgeCard[] = [
     id: '2',
     title: 'चिंता को समझना',
     content: 'चिंता तनाव की एक सामान्य प्रतिक्रिया है, लेकिन जब यह अत्यधिक हो जाती है, तो यह दैनिक जीवन को प्रभावित कर सकती है।',
+    fullContent: `# चिंता को समझना
+
+चिंता एक प्राकृतिक मानवीय भावना है जिसका अनुभव हर व्यक्ति कभी न कभी करता है। यह तनाव और संभावित खतरों के प्रति हमारे शरीर की प्रतिक्रिया का तरीका है।
+
+## चिंता क्या है?
+
+चिंता भविष्य की घटनाओं या स्थितियों के बारे में चिंता, डर या बेचैनी की भावनाओं से चिह्नित होती है। जबकि किसी बड़ी परीक्षा, नौकरी के इंटरव्यू या महत्वपूर्ण प्रस्तुति से पहले चिंतित महसूस करना सामान्य है।
+
+## सामान्य लक्षण
+
+**शारीरिक लक्षण:**
+- तेज़ दिल की धड़कन
+- पसीना आना
+- कांपना या हिलना
+- सांस की तकलीफ
+- मांसपेशियों में तनाव
+- थकान
+
+**भावनात्मक लक्षण:**
+- निरंतर चिंता
+- अभिभूत महसूस करना
+- चिड़चिड़ाहट
+- बेचैनी
+- ध्यान केंद्रित करने में कठिनाई
+
+## मुकाबला करने की रणनीतियां
+
+### 1. गहरी सांस लेने के व्यायाम
+4-7-8 तकनीक का अभ्यास करें: 4 गिनती के लिए सांस लें, 7 के लिए रोकें, 8 के लिए छोड़ें।
+
+### 2. नियमित व्यायाम
+शारीरिक गतिविधि चिंता के लक्षणों को काफी कम कर सकती है।
+
+### 3. माइंडफुलनेस और ध्यान
+बिना निर्णय के वर्तमान क्षण पर ध्यान दें।
+
+## कब पेशेवर मदद लें
+
+मानसिक स्वास्थ्य पेशेवर से संपर्क करने पर विचार करें यदि:
+- चिंता दैनिक गतिविधियों में हस्तक्षेप करती है
+- आप चिंता के कारण स्थितियों से बचते हैं
+- आपको पैनिक अटैक आते हैं
+
+याद रखें, मदद मांगना कमजोरी का नहीं बल्कि ताकत का संकेत है।`,
     language: 'hi',
     category: 'Mental Health',
     tags: ['चिंता', 'मानसिक स्वास्थ्य']
@@ -37,6 +132,80 @@ export const knowledgeCards: KnowledgeCard[] = [
     id: '3',
     title: 'Study-Life Balance',
     content: 'Maintaining a healthy balance between academic pursuits and personal well-being is crucial for long-term success and happiness.',
+    fullContent: `# Study-Life Balance: A Guide for Students
+
+Achieving a healthy balance between academic responsibilities and personal well-being is one of the most important skills you can develop as a student. This balance is crucial not just for academic success, but for your overall health and happiness.
+
+## Why Balance Matters
+
+When we focus exclusively on studies without considering other aspects of life, we often experience:
+- Burnout and exhaustion
+- Decreased motivation
+- Poor physical health
+- Strained relationships
+- Reduced creativity and problem-solving abilities
+
+## Key Principles of Study-Life Balance
+
+### 1. Time Management
+- **Use a planner or digital calendar** to organize your schedule
+- **Set realistic goals** for what you can accomplish each day
+- **Prioritize tasks** based on importance and deadlines
+- **Avoid procrastination** by breaking large tasks into smaller, manageable chunks
+
+### 2. Create Boundaries
+- **Designate study spaces** separate from relaxation areas
+- **Set specific study hours** and stick to them
+- **Learn to say no** to activities that don't align with your priorities
+- **Turn off notifications** during focused study time
+
+### 3. Self-Care Practices
+- **Get adequate sleep** (7-9 hours per night)
+- **Eat nutritious meals** regularly
+- **Exercise regularly** - even 20-30 minutes daily can make a difference
+- **Stay hydrated** throughout the day
+
+### 4. Social Connections
+- **Maintain friendships** outside of academic circles
+- **Spend quality time** with family
+- **Join clubs or activities** that interest you
+- **Seek support** when you need it
+
+## Practical Strategies
+
+### The Pomodoro Technique
+- Study for 25 minutes
+- Take a 5-minute break
+- Repeat 3-4 times
+- Take a longer 15-30 minute break
+
+### Weekly Planning
+- Plan your week every Sunday
+- Include both study time and leisure activities
+- Build in buffer time for unexpected tasks
+- Review and adjust as needed
+
+### Stress Management
+- Practice deep breathing exercises
+- Try meditation or mindfulness
+- Engage in hobbies you enjoy
+- Spend time in nature
+
+## Warning Signs of Imbalance
+
+Watch out for these signs that your balance may be off:
+- Constant fatigue or exhaustion
+- Difficulty concentrating
+- Neglecting personal hygiene or health
+- Isolating from friends and family
+- Feeling overwhelmed or anxious most of the time
+- Loss of interest in activities you once enjoyed
+
+## Creating Your Personal Balance
+
+Remember that balance looks different for everyone. What works for your friend might not work for you. Experiment with different strategies and find what helps you feel most productive and fulfilled.
+
+The goal isn't perfection—it's progress. Start small, be patient with yourself, and gradually build habits that support both your academic goals and your overall well-being.`,
     language: 'en',
     category: 'Academic',
     tags: ['study', 'balance', 'wellness']
@@ -45,6 +214,123 @@ export const knowledgeCards: KnowledgeCard[] = [
     id: '4',
     title: 'Mindfulness Techniques',
     content: 'Simple mindfulness practices that can be incorporated into your daily routine to reduce stress and improve focus.',
+    fullContent: `# Mindfulness Techniques for Daily Practice
+
+Mindfulness is the practice of being fully present and engaged in the current moment, without judgment. It's a powerful tool for reducing stress, improving focus, and enhancing overall well-being.
+
+## What is Mindfulness?
+
+Mindfulness involves paying attention to your thoughts, feelings, bodily sensations, and surrounding environment with openness and without judgment. It's about being aware of where you are and what you're doing, without being overwhelmed by what's happening around you.
+
+## Benefits of Mindfulness
+
+Regular mindfulness practice can lead to:
+- **Reduced stress and anxiety**
+- **Improved focus and concentration**
+- **Better emotional regulation**
+- **Enhanced self-awareness**
+- **Improved sleep quality**
+- **Greater resilience to challenges**
+- **Increased compassion and empathy**
+
+## Simple Mindfulness Techniques
+
+### 1. Mindful Breathing
+**How to practice:**
+- Find a comfortable position
+- Close your eyes or soften your gaze
+- Focus on your natural breath
+- Notice the sensation of breathing in and out
+- When your mind wanders, gently return focus to your breath
+
+**Duration:** Start with 5 minutes, gradually increase to 10-20 minutes
+
+### 2. Body Scan Meditation
+**How to practice:**
+- Lie down comfortably
+- Start at the top of your head
+- Slowly move your attention through each part of your body
+- Notice any sensations without trying to change them
+- Continue down to your toes
+
+**Duration:** 10-30 minutes
+
+### 3. Mindful Walking
+**How to practice:**
+- Walk at a slower pace than usual
+- Focus on the sensation of your feet touching the ground
+- Notice the movement of your legs and the rhythm of your steps
+- Observe your surroundings without judgment
+
+**Duration:** 5-15 minutes
+
+### 4. Mindful Eating
+**How to practice:**
+- Eat without distractions (no TV, phone, or reading)
+- Notice the colors, textures, and smells of your food
+- Chew slowly and savor each bite
+- Pay attention to how the food tastes and feels
+
+### 5. The 5-4-3-2-1 Grounding Technique
+**How to practice:**
+- **5 things you can see** - Look around and name 5 things you can see
+- **4 things you can touch** - Notice 4 things you can feel
+- **3 things you can hear** - Listen for 3 different sounds
+- **2 things you can smell** - Identify 2 scents
+- **1 thing you can taste** - Notice any taste in your mouth
+
+## Incorporating Mindfulness into Daily Life
+
+### Morning Practice
+- Start your day with 5 minutes of mindful breathing
+- Set an intention for the day
+- Practice gratitude by noting three things you're thankful for
+
+### During Work/Study
+- Take mindful breaks every hour
+- Practice mindful breathing before stressful tasks
+- Use transition moments (walking between classes) for brief mindfulness
+
+### Evening Practice
+- Reflect on your day without judgment
+- Practice progressive muscle relaxation
+- End with gratitude or loving-kindness meditation
+
+## Tips for Building a Practice
+
+### Start Small
+- Begin with just 5 minutes a day
+- Consistency is more important than duration
+- Use apps or guided meditations if helpful
+
+### Be Patient
+- Your mind will wander - this is normal
+- Don't judge yourself for having thoughts
+- Gently return focus when you notice wandering
+
+### Find What Works
+- Experiment with different techniques
+- Practice at different times of day
+- Adapt techniques to fit your lifestyle
+
+## Common Challenges and Solutions
+
+**"I don't have time"**
+- Start with just 3-5 minutes
+- Practice during routine activities
+- Use micro-moments throughout the day
+
+**"My mind is too busy"**
+- This is exactly why you need mindfulness
+- Start with guided meditations
+- Remember: noticing thoughts is mindfulness
+
+**"I'm not doing it right"**
+- There's no "perfect" way to be mindful
+- The practice is in noticing and returning
+- Be compassionate with yourself
+
+Remember, mindfulness is a practice, not a destination. The more you practice, the more natural it becomes, and the more benefits you'll experience in your daily life.`,
     language: 'en',
     category: 'Wellness',
     tags: ['mindfulness', 'meditation', 'stress']

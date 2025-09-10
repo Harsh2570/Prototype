@@ -1,16 +1,20 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Search, Filter, Globe, BookOpen, Tag } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from '../components/ui/dialog';
+import { ScrollArea } from '../components/ui/scroll-area';
 import { knowledgeCards } from '../data/demoData';
+import type { KnowledgeCard } from '../types';
 
 const KnowledgeHub = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedLanguage, setSelectedLanguage] = useState<'all' | 'en' | 'hi'>('all');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  const [selectedArticle, setSelectedArticle] = useState<KnowledgeCard | null>(null);
 
   const categories = Array.from(new Set(knowledgeCards.map(card => card.category)));
 
@@ -160,7 +164,11 @@ const KnowledgeHub = () => {
                     ))}
                   </div>
                   
-                  <Button className="w-full mt-4" size="sm">
+                  <Button 
+                    className="w-full mt-4" 
+                    size="sm"
+                    onClick={() => setSelectedArticle(card)}
+                  >
                     Read More
                   </Button>
                 </CardContent>
@@ -242,6 +250,55 @@ const KnowledgeHub = () => {
             </CardContent>
           </Card>
         </motion.div>
+
+        {/* Article Modal */}
+        <Dialog open={!!selectedArticle} onOpenChange={() => setSelectedArticle(null)}>
+          <DialogContent className="max-w-4xl max-h-[80vh]">
+            <DialogHeader>
+              <div className="flex items-start justify-between">
+                <DialogTitle className="text-xl pr-8">
+                  {selectedArticle?.title}
+                </DialogTitle>
+                <div className="flex gap-2">
+                  <Badge 
+                    variant="secondary" 
+                    className={selectedArticle?.language === 'hi' ? 'bg-orange-100 text-orange-700' : 'bg-blue-100 text-blue-700'}
+                  >
+                    {selectedArticle?.language === 'hi' ? 'हिंदी' : 'EN'}
+                  </Badge>
+                  <Badge variant="outline">
+                    <BookOpen className="w-3 h-3 mr-1" />
+                    {selectedArticle?.category}
+                  </Badge>
+                </div>
+              </div>
+            </DialogHeader>
+            
+            <ScrollArea className="max-h-[60vh] pr-4">
+              <div className="space-y-4">
+                {/* Tags */}
+                <div className="flex flex-wrap gap-2">
+                  {selectedArticle?.tags.map(tag => (
+                    <Badge key={tag} variant="outline" className="text-xs">
+                      <Tag className="w-3 h-3 mr-1" />
+                      {tag}
+                    </Badge>
+                  ))}
+                </div>
+
+                {/* Full Content */}
+                <div className="prose prose-sm max-w-none">
+                  <div 
+                    className="text-gray-700 dark:text-gray-300 leading-relaxed whitespace-pre-line"
+                    style={{ fontFamily: 'inherit' }}
+                  >
+                    {selectedArticle?.fullContent || selectedArticle?.content}
+                  </div>
+                </div>
+              </div>
+            </ScrollArea>
+          </DialogContent>
+        </Dialog>
       </div>
     </div>
   );

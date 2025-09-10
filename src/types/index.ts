@@ -27,6 +27,7 @@ export interface KnowledgeCard {
   id: string;
   title: string;
   content: string;
+  fullContent?: string;
   language: 'en' | 'hi';
   category: string;
   tags: string[];
