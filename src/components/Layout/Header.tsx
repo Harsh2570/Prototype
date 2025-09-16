@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { Bell, Search, Globe2, Sun, Moon } from 'lucide-react';
 import { Button } from '../ui/button';
@@ -14,19 +13,6 @@ import {
 import { Avatar, AvatarFallback } from '../ui/avatar';
 import { useAppContext } from '../../contexts/AppContext';
 import { t } from '../../lib/utils';
-
-const languages = [
-  { code: 'en', label: 'English' },
-  { code: 'hi', label: 'हिन्दी' },
-  { code: 'bn', label: 'বাংলা' },
-  { code: 'mr', label: 'मराठी' },
-  { code: 'te', label: 'తెలుగు' },
-  { code: 'ta', label: 'தமிழ்' },
-  { code: 'gu', label: 'ગુજરાતી' },
-  { code: 'pa', label: 'ਪੰਜਾਬੀ' },
-  { code: 'kn', label: 'ಕನ್ನಡ' },
-  { code: 'ml', label: 'മലയാളം' },
-] as const;
 
 const Header = () => {
   const { state, dispatch } = useAppContext();

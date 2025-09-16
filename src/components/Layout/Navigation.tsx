@@ -44,7 +44,7 @@ const Navigation = () => {
             <Shield className="w-6 h-6 text-white" />
           </div>
           <div>
-            <h1 className="text-lg font-bold text-gray-900 dark:text-white">MindCare</h1>
+            <h1 className="text-lg font-bold text-gray-900 dark:text-white">MITRA</h1>
             <p className="text-xs text-gray-600 dark:text-gray-400">Mental Health Platform</p>
           </div>
         </div>

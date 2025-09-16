@@ -1,4 +1,3 @@
-import React from 'react';
 import { Button } from '../ui/button';
 import { Moon, Sun } from 'lucide-react';
 import { useAppContext } from '../../contexts/AppContext';
@@ -23,9 +22,3 @@ const BottomBar = () => {
 };
 
 export default BottomBar;
-
-
-
-
-
-

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Mail, User, Shield, Building2 } from 'lucide-react';
+import { X, User, Shield, Building2 } from 'lucide-react';
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
 import { Label } from '../ui/label';
@@ -92,7 +92,7 @@ const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                 
                 {mode === 'choice' && (
                   <>
-                    <CardTitle className="text-center">Welcome to MindCare</CardTitle>
+                    <CardTitle className="text-center">Welcome to MITRA</CardTitle>
                     <CardDescription className="text-center">
                       Choose how you'd like to access the platform
                     </CardDescription>

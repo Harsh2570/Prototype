@@ -91,7 +91,7 @@ const ChatBot = () => {
                 <Bot className="w-6 h-6 text-white" />
               </div>
               <div>
-                <span>MindCare Assistant</span>
+                <span>Chat Assistant</span>
                 <div className="text-sm font-normal text-gray-600 dark:text-gray-400">
                   Online • Ready to help
                 </div>
