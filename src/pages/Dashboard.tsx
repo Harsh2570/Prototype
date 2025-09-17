@@ -91,6 +91,26 @@ const Dashboard = () => {
           </p>
         </motion.div>
 
+        {/* Emergency SOS Button */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ delay: 0.2 }}
+          className="flex justify-center"
+        >
+          <Link to="/emergency">
+            <Button 
+              variant="destructive" 
+              size="lg"
+              className="bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 flex items-center gap-3"
+            >
+              <AlertTriangle className="w-6 h-6" />
+              <span className="text-lg">🆘 EMERGENCY SOS</span>
+              <AlertTriangle className="w-6 h-6" />
+            </Button>
+          </Link>
+        </motion.div>
+
         {/* Quick Stats */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
           {stats.map((stat, index) => (

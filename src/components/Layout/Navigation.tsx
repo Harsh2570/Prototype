@@ -32,7 +32,6 @@ const Navigation = () => {
     { path: '/mood-journal', icon: BarChart3, key: 'Mood Journal' as any },
     { path: '/habits', icon: CheckSquare, key: 'nav.habits' },
     { path: '/journal', icon: Book, key: 'Journal' as any },
-    { path: '/resources', icon: Library, key: 'nav.resources' },
     { path: '/org', icon: Shield, key: 'nav.org', orgOnly: true },
   ];
 
