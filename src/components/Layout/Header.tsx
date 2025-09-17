@@ -26,12 +26,12 @@ const Header = () => {
     <header className="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700 px-4 md:px-6 py-4 lg:ml-64">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-4 flex-1">
-          {/* Mobile hamburger menu */}
+          {/* Hamburger menu for all devices */}
           <Button
             variant="ghost"
             size="sm"
             onClick={() => dispatch({ type: 'TOGGLE_MOBILE_MENU' })}
-            className="lg:hidden p-2"
+            className="p-2"
           >
             <Menu className="w-5 h-5" />
           </Button>
