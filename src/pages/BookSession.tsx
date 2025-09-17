@@ -78,7 +78,7 @@ const BookSession = () => {
 
   if (bookingComplete) {
     return (
-      <div className="p-6 ml-64">
+      <div className="p-6 lg:ml-64">
         <div className="max-w-2xl mx-auto">
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
@@ -153,7 +153,7 @@ const BookSession = () => {
   }
 
   return (
-    <div className="p-6 ml-64">
+    <div className="p-6 lg:ml-64">
       <div className="max-w-4xl mx-auto space-y-8">
         <motion.div
           initial={{ opacity: 0, y: -20 }}

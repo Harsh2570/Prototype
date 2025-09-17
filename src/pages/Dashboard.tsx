@@ -75,7 +75,7 @@ const Dashboard = () => {
   ];
 
   return (
-    <div className="p-6 ml-64">
+    <div className="p-6 lg:ml-64">
       <div className="max-w-7xl mx-auto space-y-8">
         {/* Header */}
         <motion.div

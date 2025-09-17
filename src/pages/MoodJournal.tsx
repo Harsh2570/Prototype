@@ -50,7 +50,7 @@ const MoodJournal = () => {
   };
 
   return (
-    <div className="p-6 ml-64">
+    <div className="p-6 lg:ml-64">
       <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div>
           <Card>

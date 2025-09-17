@@ -104,7 +104,7 @@ const StudentSupport = () => {
   };
 
   return (
-    <div className="p-6 ml-64">
+    <div className="p-6 lg:ml-64">
       <div className="max-w-6xl mx-auto space-y-8">
         <motion.div
           initial={{ opacity: 0, y: -20 }}

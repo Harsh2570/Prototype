@@ -69,7 +69,7 @@ const ChatBot = () => {
   };
 
   return (
-    <div className="p-6 ml-64">
+    <div className="p-6 lg:ml-64">
       <div className="max-w-4xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: -20 }}

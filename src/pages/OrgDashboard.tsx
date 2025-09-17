@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 
 const OrgDashboard = () => {
   return (
-    <div className="p-6 ml-64">
+    <div className="p-6 lg:ml-64">
       <div className="max-w-6xl mx-auto space-y-8">
         <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} className="text-center">
           <div className="flex items-center justify-center gap-3 mb-4">
