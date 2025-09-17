@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Bell, Search, Globe2, Sun, Moon } from 'lucide-react';
+import { Bell, Search, Globe2, Sun, Moon, Menu } from 'lucide-react';
 import { Button } from '../ui/button';
 import { Input } from '../ui/input';
 import {
@@ -23,10 +23,21 @@ const Header = () => {
   ];
 
   return (
-    <header className="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700 px-6 py-4 ml-64">
+    <header className="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700 px-4 md:px-6 py-4 lg:ml-64">
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-4 flex-1 max-w-md">
-          <div className="relative flex-1">
+        <div className="flex items-center gap-4 flex-1">
+          {/* Mobile hamburger menu */}
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => dispatch({ type: 'TOGGLE_MOBILE_MENU' })}
+            className="lg:hidden p-2"
+          >
+            <Menu className="w-5 h-5" />
+          </Button>
+
+          {/* Search bar */}
+          <div className="relative flex-1 max-w-md">
             <Search className="w-4 h-4 absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
             <Input 
               placeholder={t('header.search.placeholder', state.language)}
@@ -35,7 +46,8 @@ const Header = () => {
           </div>
         </div>
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2 md:gap-4">
+          {/* Theme toggle - show text only on medium screens and up */}
           <Button
             variant="outline"
             size="sm"
@@ -43,16 +55,18 @@ const Header = () => {
             className="flex items-center gap-2"
           >
             {state.isDarkMode ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-            {state.isDarkMode ? 'Light' : 'Dark'}
+            <span className="hidden md:inline">{state.isDarkMode ? 'Light' : 'Dark'}</span>
           </Button>
+          
+          {/* Language toggle - hide on small screens */}
           <Button
             variant="outline"
             size="sm"
             onClick={() => dispatch({ type: 'SET_LANGUAGE', payload: state.language === 'en' ? 'hi' : 'en' })}
-            className="flex items-center gap-2"
+            className="hidden sm:flex items-center gap-2"
           >
             <Globe2 className="w-4 h-4" />
-            {state.language === 'en' ? 'हिन्दी' : 'English'}
+            <span className="hidden md:inline">{state.language === 'en' ? 'हिन्दी' : 'English'}</span>
           </Button>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>

@@ -13,6 +13,7 @@ interface AppState {
   xp?: number;
   level?: number;
   pet?: VirtualPet | null;
+  isMobileMenuOpen: boolean;
 }
 
 type AppAction =
@@ -27,7 +28,8 @@ type AppAction =
   | { type: 'LOAD_STATE'; payload: Partial<AppState> }
   | { type: 'AWARD_XP'; payload: number }
   | { type: 'SET_PET'; payload: VirtualPet }
-  | { type: 'RENAME_PET'; payload: string };
+  | { type: 'RENAME_PET'; payload: string }
+  | { type: 'TOGGLE_MOBILE_MENU' };
 
 const initialState: AppState = {
   user: null,
@@ -41,6 +43,7 @@ const initialState: AppState = {
   xp: 0,
   level: 1,
   pet: null,
+  isMobileMenuOpen: false,
 };
 
 const AppContext = createContext<{
@@ -101,6 +104,8 @@ function appReducer(state: AppState, action: AppAction): AppState {
       return { ...state, pet: action.payload };
     case 'RENAME_PET':
       return state.pet ? { ...state, pet: { ...state.pet, name: action.payload } } : state;
+    case 'TOGGLE_MOBILE_MENU':
+      return { ...state, isMobileMenuOpen: !state.isMobileMenuOpen };
     default:
       return state;
   }

@@ -37,8 +37,20 @@ const Navigation = () => {
   ];
 
   return (
-    <nav className="bg-white dark:bg-gray-900 border-r border-gray-200 dark:border-gray-700 w-64 min-h-screen fixed left-0 top-0 z-40">
-      <div className="p-6">
+    <>
+      {/* Mobile overlay */}
+      {state.isMobileMenuOpen && (
+        <div 
+          className="fixed inset-0 bg-black bg-opacity-50 z-40 lg:hidden"
+          onClick={() => dispatch({ type: 'TOGGLE_MOBILE_MENU' })}
+        />
+      )}
+      
+      {/* Navigation sidebar */}
+      <nav className={`bg-white dark:bg-gray-900 border-r border-gray-200 dark:border-gray-700 w-64 min-h-screen fixed left-0 top-0 z-50 transform transition-transform duration-300 ease-in-out ${
+        state.isMobileMenuOpen ? 'translate-x-0' : '-translate-x-full'
+      } lg:translate-x-0`}>
+        <div className="p-6">
         <div className="flex items-center gap-3 mb-8">
           <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center">
             <Shield className="w-6 h-6 text-white" />
@@ -57,7 +69,12 @@ const Navigation = () => {
             const Icon = item.icon;
             
             return (
-              <Link key={item.path} to={item.path}>
+              <Link key={item.path} to={item.path} onClick={() => {
+                // Close mobile menu when navigation item is clicked
+                if (state.isMobileMenuOpen) {
+                  dispatch({ type: 'TOGGLE_MOBILE_MENU' });
+                }
+              }}>
                 <motion.div
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
@@ -116,6 +133,7 @@ const Navigation = () => {
         </div>
       </div>
     </nav>
+    </>
   );
 };
 
