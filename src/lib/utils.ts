@@ -39,7 +39,7 @@ export const tDict: Dictionary = {
   // Page titles
   'page.community.title': { en: 'Community Forum', hi: 'समुदाय फ़ोरम' },
   'page.community.subtitle': { en: 'Connect with peers, share experiences, and support each other', hi: 'साथियों से जुड़ें, अनुभव साझा करें और सहयोग करें' },
-  'page.achievements.title': { en: 'Achievements & Gaming', hi: 'उपलब्धियां व गेमिफिकेशन' },
+  'page.achievements.title': { en: 'Achievements', hi: 'उपलब्धियां' },
   'page.achievements.subtitle': { en: 'Track your progress and unlock rewards on your mental health journey', hi: 'अपनी प्रगति ट्रैक करें और इनाम पाएं' },
   'page.studentSpace.title': { en: 'Student Space', hi: 'विद्यार्थी स्पेस' },
   'page.studentSpace.subtitle': { en: 'Tools to study, connect, and grow', hi: 'पढ़ाई, जुड़ाव और विकास के उपकरण' },

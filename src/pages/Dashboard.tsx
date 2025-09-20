@@ -105,7 +105,7 @@ const Dashboard = () => {
               className="bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-8 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200 flex items-center gap-3"
             >
               <AlertTriangle className="w-6 h-6" />
-              <span className="text-lg">🆘 EMERGENCY SOS</span>
+              <span className="text-lg">EMERGENCY SOS</span>
               <AlertTriangle className="w-6 h-6" />
             </Button>
           </Link>
